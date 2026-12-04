@@ -115,3 +115,9 @@ This diary is written as the work happens; entries are dated and factual.
    base_url; it is constructed elsewhere in the SDK and is invariant to
    provider URL spelling. This narrows the search space for maintainers
    and is written up as a standalone repro in `REPRO-invalid-url.md`.
+9. **Version scope of Finding 7 widened:** upgraded the same venv to
+   `openminion==0.1.25` (the current release; release notes mention
+   HTTP-reuse and tool-call-fallback work) and re-ran the identical
+   Ollama turn — byte-identical `Invalid port: ':1]'` failure. The bug
+   is live in the current release, not a stale-version artifact.
+   `REPRO-invalid-url.md` updated to state the two-version scope.
