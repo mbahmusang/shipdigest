@@ -1,6 +1,6 @@
 # Repro: every real model provider fails with `InvalidURL: Invalid port: ':1]'`
 
-**Product:** OpenMinion Python SDK, `openminion==0.1.24` (PyPI)
+**Product:** OpenMinion Python SDK — confirmed on `0.1.24` and `0.1.25` (PyPI; 0.1.25 is the current release)
 **Environment:** Linux x86-64, Python 3.12.3, clean venv
 **Severity (builder impact):** total — no real model can complete a single
 turn; only the `echo` provider works.
