@@ -17,3 +17,18 @@ For a real model, re-init with `--provider ollama` or
 - `agent.py` — the agent (SDK `Agent`, one repeatable workflow).
 - `sample_CHANGELOG.md` — fixture input.
 - `FINDINGS.md` — Building Blocks Tested / What We Learned diary.
+
+## How the SDK workflow runs here
+
+1. **Configure once** — `openminion config init` (or `setup`) writes
+   `.openminion/agents.json` with the chosen provider connection.
+   `Agent()` picks this config up automatically from the project tree.
+2. **One agent, one job** — `agent.py` builds
+   `openminion.api.Agent(instructions=..., name="shipdigest")` and calls
+   `agent.run(prompt)` with the changelog text.
+3. **A turn is more than one call** — the runtime classifies freshness,
+   extracts memory, reflects, then answers; the returned
+   `AgentRunResult` carries `text`, `stats`, `run_state`, the session id
+   and full turn metadata (see FINDINGS.md for the measured breakdown).
+4. **State persists** — sessions and memory captures are stored under
+   `.openminion/state/`, so follow-up runs continue with context.
