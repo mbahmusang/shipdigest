@@ -107,3 +107,11 @@ This diary is written as the work happens; entries are dated and factual.
      the point of ProviderError wrapping; audit host:port handling for
      IPv6 literals in the provider/gateway path; add a localhost
      IPv6-first resolution case to the provider smoke tests.
+8. **Follow-up experiment on Finding 7 (negative result, recorded as
+   such):** the provider base_url was rewritten three ways —
+   `http://127.0.0.1:11434`, `http://localhost:11434`,
+   `http://[::1]:11434` — and the `':1]'` error is byte-identical in all
+   three. The mangled URL is therefore NOT the configured provider
+   base_url; it is constructed elsewhere in the SDK and is invariant to
+   provider URL spelling. This narrows the search space for maintainers
+   and is written up as a standalone repro in `REPRO-invalid-url.md`.

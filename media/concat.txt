@@ -1,0 +1,13 @@
+file 'slides/01-title.png'
+duration 8
+file 'slides/02-workflow.png'
+duration 12
+file 'slides/03-echo.png'
+duration 14
+file 'slides/04-bug.png'
+duration 15
+file 'slides/05-ruledout.png'
+duration 13
+file 'slides/06-learned.png'
+duration 10
+file 'slides/06-learned.png'
