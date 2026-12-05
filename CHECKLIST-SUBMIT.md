@@ -5,16 +5,16 @@ Criteria from the official DoraHacks page + official docs
 READY = evidence in this repo · PENDING = outside this repo / blocked.
 
 ## Submission package (goes into the PR)
-- [x] Public source repository — **PENDING**: this repo is complete in
-      local git (4 commits); publishing needs the owner's GitHub account.
+- [x] Public source repository — READY: https://github.com/mbahmusang/shipdigest
+      (published 2026-12-05, MIT, full history).
 - [x] README with setup and run instructions — READY (`README.md`).
 - [x] Short explanation of the OpenMinion SDK workflow — READY
       (`README.md` § "How the SDK workflow runs here").
 - [x] One working example — READY (`agent.py` + `sample_CHANGELOG.md`;
       echo-provider run completes end-to-end, session + memory persisted).
 - [x] Demo video, 1–5 minutes — READY (`media/demo.mp4`, 82 s; shows the
-      echo run and the real-provider failure honestly). Hosting link
-      (YouTube etc.) PENDING owner account.
+      echo run and the real-provider failure honestly). The file ships in the repo;
+      if the PR form needs a hosted link, upload is a 2-minute owner step.
 - [x] "Building Blocks Tested" note — READY (`FINDINGS.md`, 9 findings).
 - [x] "What We Learned" note — READY (`FINDINGS.md`).
 - [ ] PR to the dedicated Hackathon #5 submission repository —
