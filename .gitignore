@@ -1,0 +1,4 @@
+.openminion/
+.openminion-*/
+__pycache__/
+*.pyc
